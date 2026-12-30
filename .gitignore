@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Secrets and private configuration
+.env
+.env.local
+
+# Python temporary cache files
+__pycache__/
+*.py[cod]
+
+# Test caches and local logs
+.pytest_cache/
+*.log
