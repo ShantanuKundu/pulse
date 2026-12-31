@@ -1,2 +1,2 @@
-httpsx
+httpx
 beautifulsoup4
